@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+.navbar-fixed {
+  @apply fixed z-9999 backdrop-blur-md;
+  box-shadow: inset 0 -1px 0 0 rgba(0, 0, 0, 0.2);
+}
+
+.hamburger-line {
+  @apply w-[30px] h-0.5 my-2 block bg-black dark:bg-white;
+}
+
+.hamburger-active > span:nth-child(1) {
+  @apply rotate-45;
+}
+
+.hamburger-active > span:nth-child(2) {
+  @apply scale-0;
+}
+
+.hamburger-active > span:nth-child(3) {
+  @apply origin-bottom-left -rotate-45;
+}
+
+/* Tambahkan varian dark secara manual */
+@variant dark (&:where(.dark, .dark *)) {
+}
+
+/* styling dark mode */
+.dark body {
+  background-color: #0f172a; 
+  color: white;
+}
+
+.dark header {
+  backdrop-filter: blur(6px);
+}
+
+.dark blog {
+  background-color: #0f172a;
+}
+
+.dark footer {
+  background-color: #0f172a;
+}
+
+#icon-sun-moon::before {
+  content: "☀️";
+  display: block;
+  font-size: 22px;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+/* Saat mode gelap → ikon bulan */
+.dark #icon-sun-moon::before {
+  content: "🌙";
+  font-size: 22px;
+  transform: rotate(180deg) scale(0.9);
+}
+
+/* Love Pop Animation */
+@keyframes love-pop {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.4);
+  }
+  60% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.love-animate {
+  animation: love-pop 0.6s ease-in-out;
+}
+
+/* Love burst effect */
+.love-burst {
+  position: absolute;
+  font-size: 14px;
+  animation: burst 0.6s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes burst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) scale(1.5);
+  }
+}
+
+.social-btn {
+  @apply w-11 h-11 rounded-full flex items-center justify-center
+         border border-slate-300 text-slate-400
+         hover:border-sky-400 hover:bg-sky-400 hover:text-white
+         transition duration-300;
+}
+
+.social-btn i {
+  @apply w-5 h-5;
+}
+
+.social-btn:hover i {
+  transform: scale(1.15);
+}
+
+.social-btn:active {
+  transform: scale(0.9);
+}
+
+.client-slider {
+  animation: slide 30s linear infinite;
+}
+
+.client-item {
+  @apply flex items-center justify-center min-w-[260px] p-8 rounded-2xl bg-white/5 backdrop-blur-md;
+}
+
+.client-item img {
+  @apply h-16 lg:h-20 grayscale opacity-70 transition duration-500;
+}
+
+.client-item:hover img {
+  @apply grayscale-0 opacity-100 scale-110;
+}
+
+/* Pause saat hover */
+.client-slider:hover {
+  animation-play-state: paused;
+}
+
+/* Animasi */
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.text-shimmer {
+  background: linear-gradient(90deg, #BBEAED 25%, #FF5545 50%, #BBEAED 75%);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  padding-bottom: 0.2em;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes rainbow-glow {
+  0% { filter: drop-shadow(0 0 15px #61bafa); }
+  50% { filter: drop-shadow(0 0 15px #ff00ff); }
+  100% { filter: drop-shadow(0 0 15px #61bafa); }
+}
+

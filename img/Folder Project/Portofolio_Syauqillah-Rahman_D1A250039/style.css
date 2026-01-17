@@ -1,0 +1,101 @@
+.jumbotron {
+    padding-top: 3rem;
+    background-color: #8bfbc9ff;
+}
+
+#projects {
+    background-color: #003f32ff;
+    padding-bottom: 60px;
+    margin-bottom: -5px;
+    padding-top: 5px;
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+}
+
+/*pengaturan svg supaya tidak bolong*/
+svg {
+    transform: translateY(1px);
+    display: block;
+    width: 100%;
+}
+
+svg {
+    display: block;
+    width: 100%;
+    margin-bottom: -2px;
+    shape-rendering: crispEdges;
+}
+
+/* teks pada nav bar "Syauqillah Rahman" di kiri */
+.navbar-brand {
+    font-family: montserrat;
+    font-size: 20px;      
+    font-weight: 550;   
+    letter-spacing: 1px; 
+}
+
+/* mengubah menu di kanan atas*/
+.nav-item .nav-link {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* menebalkan menu yang sedang aktif saja */
+.nav-link.active {
+    font-weight: 600; 
+}
+
+#about {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+#contact {
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+}
+
+/* Bagain warna outline dan shadow input saat diklik berubah */
+.form-control:focus {
+    border-color: #00c843ff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 199, 139, 0.37);
+}
+
+.btn-primary {
+    background-color: #0e7d3eff;
+    border-color: #198754;
+}
+
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.5);
+}
+
+/* pengaturan projects pada section */
+#projects .col-md-4 {
+    display:flex;
+}
+
+/* Bentuk bagian Projects */
+#projects .card {
+    margin: 30px;
+    flex-direction: column;
+    width: 100%;
+    border: 2px solid #1d8affff; 
+    border-radius: 18px;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Efek saat kartu di-hover (disentuh kursor) */
+#projects .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 5px 16px 30px rgba(13, 101, 253, 0.56); 
+    border-color: #1fffc0ff; 
+}
+
+/* Memastikan gambar di dalam kartu pas */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Responsive Site - Lab</title>
+    <link rel="stylesheet" href="style.uts.css" />
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">WEBDesain.Sh.Rahman</h1>
+            <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">🌙</button>
+            <nav>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+                <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="nav-links">☰</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h2>Selamat Datang Di Website Kami</h2>
+                <p>Kami menyediakan berbagai layanan jasa digital untuk membantu pekerjaan dan bisnis Anda</p>
+                <a href="#services" class="btn"><b>Lihat Layanan</b></a>
+            </div>
+        </section>
+        <section id="about" class="about section">
+            <div class="container">
+                <h2>Tentang Kami</h2>
+                <p class="about-summary">
+                    Kami adalah tim profesional yang berfokus pada pengembangan dan pembuatan berbagai desain digital.
+                    <span class="more-text" id="moreText" hidden>
+                        Dengan pengalaman lintas industri, kami mendesain dan mengimplementasikan solusi yang membantu
+                        bisnis tumbuh-dari startup sampai perusahaan menengah hingga tingkat atas. Kami mengutamakan
+                        hasil yang terukur dan
+                        menyesuaikan dengan jenis bisnis yang dijalankan maupun untuk pekerjaan yang sesuai dengan
+                        kebutuhan Anda.
+                    </span>
+                </p>
+                <button id="aboutToggle" class="link-btn" aria-expanded="false">Baca selengkapnya</button>
+                <div class="values">
+                    <h3>Nilai Kami</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">💡</div>
+                            <h4>Inovasi</h4>
+                            <p>Selalu mencari solusi kreatif dan inofatif serta teknologi yang terdepan untuk setiap
+                                tantangan dan kesempatan.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">⚡</div>
+                            <h4>Efisiensi</h4>
+                            <p>Mengutamakan proses untuk memberikan hasil yang terbaik dalam pengerjaan kurun waktu 
+                                yang cepat dan tepat.
+                            </p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">🤝</div>
+                            <h4>Kolaborasi</h4>
+                            <p>Bekerja sama dengan klien untuk mencapai tujuan bisnis ataupun dalam karier mereka.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team" aria-label="Tim MyWeb">
+                    <h3>Tim Kami</h3>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="avatar" aria-hidden="true">S</div>
+                            <h4>Syauqillah Rahman</h4>
+                            <p>CEO Designer</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar" aria-hidden="true">B</div>
+                            <h4>Bintang Nugraha</h4>
+                            <p>Frontend Developer</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar" aria-hidden="true">I</div>
+                            <h4>Ilham Boy Fortune</h4>
+                            <p>Backend Developer</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar" aria-hidden="true">H</div>
+                            <h4>Herdi Apriansyah</h4>
+                            <p>Graphic design one</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar" aria-hidden="true">D</div>
+                            <h4>Desta Johana</h4>
+                            <p>Graphic design two</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar" aria-hidden="true">A</div>
+                            <h4>Arya Putra Aditya</h4>
+                            <p>Tester</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="services" class="services section">
+            <div class="container">
+                <h2>Layanan Kami</h2>
+                <div class="service-grid">
+                    <div class="card">
+                        <h3>Desain Website</h3>
+                        <p>Berbagai jenis website dengan tampilan yang menarik dengan UI dan UX yang terbaik</p>
+                    </div>
+                    <div class="card">
+                        <h3>Pengembangan</h3>
+                        <p>Frontend & backend yang modern serta terbaru</p>
+                    </div>
+                    <div class="card">
+                        <h3>Desain Grafis</h3>
+                        <p>Profil perusahaan, brosur, logo, desain produk, dan lainnya</p>
+                    </div>
+                    <div class="card">
+                        <h3>Freelance</h3>
+                        <p>Desain presentasi, desain artikel, mengetik konten, dan lainnya</p>
+                    </div>
+                    <div class="card">
+                        <h3>Digital Marketing</h3>
+                        <p>Promosi, pemasaran media sosial, influencer marketing</p>
+                    </div>
+                    <div class="card">
+                        <h3>Rebranding Desain</h3>
+                        <p>Desain kemasan, desain website, desan portofolio</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="testimonials" class="testimonials section">
+            <div class="container">
+                <h2>Apa Kata Klien Kami</h2>
+
+                <div class="testimonial-wrap">
+                    <button class="testi-nav prev" aria-label="Testimoni sebelumnya">‹</button>
+
+                    <ul class="testimonial-list" aria-live="polite">
+                        <li class="testimonial-card">
+                            <blockquote>
+                                <p>“Web layanan ini membantu kami meningkatkan angka penjualan dan
+                                    para timnya sangat profesional.”</p>
+                                <footer>-- Elon Musk, CEO Tesla dan SpaceX --</footer>
+                            </blockquote>
+                        </li>
+                        <li class="testimonial-card">
+                            <blockquote>
+                                <p>“Desain yang diberikan sangat sesuai harapan dan mudah digunakan dalam penerapannya.”
+                                </p>
+                                <footer>-- Bill Gates, Founder Microsoft --</footer>
+                            </blockquote>
+                        </li>
+                        <li class="testimonial-card">
+                            <blockquote>
+                                <p>"Proses pengerjaan cepat, komunikasi jelas, dan hasilnya sangat memuaskan."</p>
+                                <footer>-- Mark Zuckerberg, Founder Platforms Facebook --</footer>
+                            </blockquote>
+                        </li>
+                        <li class="testimonial-card">
+                            <blockquote>
+                                <p>"Pengerjaannya yang cepat, respon dan tanggapan kami pun cepat"</p>
+                                <footer>-- Jeff Bezos, Founder Amazon --</footer>
+                            </blockquote>
+                        </li>
+                        <li class="testimonial-card">
+                            <blockquote>
+                                <p>"Proses pengerjaan cepat, komunikasi jelas, dan hasilnya memuaskan."</p>
+                                <footer>-- Steve Jobs, Founder Founder Apple --</footer>
+                            </blockquote>
+                        </li>
+                    </ul>
+
+                    <button class="testi-nav next" aria-label="Testimoni berikutnya">›</button>
+                </div>
+
+                <div class="testi-dots" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2>Hubungi Kami</h2>
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Nama Anda" required />
+                    <input type="email" name="email" placeholder="Email Anda" required />
+                    <input type="tel" name="telepon" placeholder="No Telepon Anda" required />
+                    <textarea name="message" placeholder="Pesan Anda..." rows="4" required></textarea>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+                <p id="form-status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section about">
+                <h3>Tentang Kami</h3>
+                <p>Kami <b>WebDesain.Rh.Rahman</b> hadir sebagai website tepercaya bagi Anda, menjembatani kesenjangan
+                    antara ide kreatif dan implementasi teknologi yang terbaru.</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Tautan Cepat</h3>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Kontak</h3>
+                <p>Email : webdesian.sh.rahman@gmail.com</p>
+                <p>Telepon : +62-896-2919-7661 (CEO Desain)</p>
+                <p>Telegram : WebDesain Rahman</p>
+            </div>
+            <div class="footer-section social media">
+                <h3>Media Sosial</h3>
+                <p>Instagram : @WebDesian.rahman</p>
+                <p>Facebook : Web Desain Rahman</p>
+                <p>Tiktok : Website Desain Rahman</p>
+                <p>Youtube : WebDesain shrahman</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Web Kami. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+    <button id="scrollTopBtn" title="Kembali ke atas">↑</button>
+    <script src="script.uts.js"></script>
+</body>
+
+</html>

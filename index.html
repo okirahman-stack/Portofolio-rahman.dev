@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id" class="">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Tailwind CSS</title>
+    <link href="src/output.css" rel="stylesheet" />
+
+</head>
+
+<body class="overflow-x-hidden dark:bg-slate-900">
+    <!-- PRELOADER -->
+    <div id="preloader" class="fixed inset-0 bg-red-800 flex items-center justify-center z-9999">
+        <div class="loader w-12 h-12 border-4 border-slate-300 border-t-white rounded-full animate-spin"></div>
+    </div>
+    <!-- END PRELOADER -->
+    <!-- Header Start  -->
+    <header class="absolute top-0 left-0 w-full flex items-center z-10">
+        <div class="container">
+            <div class="flex items-center justify-between relative">
+                <div class="px-4">
+                    <a href="#home" class="font-bold text-lg text-red-800 left-14 block py-6">@<span
+                            class="text-red-500">rahman</span><span class="text-sky-700">dev</span></a>
+                </div>
+                <div class="flex items-center px-4">
+                    <button id="hamburger" name="hamburger" type="button" class="block absolute right-4 lg:hidden">
+                        <span class="hamburger-line transition duration-300 ease-in-out origin-top-left"></span>
+                        <span class="hamburger-line transition duration-300 ease-in-out"></span>
+                        <span class="hamburger-line transition duration-300 ease-in-out origin-bottom-left"></span>
+                    </button>
+                    <nav id="nav-menu"
+                        class="hidden absolute py-5 bg-white dark:bg-dark shadow-lg rounded-lg max-w-[250px] w-full right-4 top-full lg:block lg:static lg:bg-transparent lg:max-w-full lg:shadow-none lg:rounded-none">
+                        <ul class="block lg:flex lg:items-center">
+                            <li class="group">
+                                <a href="#home"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-red-500">Beranda</a>
+                            </li>
+                            <li class="group">
+                                <a href="#about"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-red-500">About</a>
+                            </li>
+                            <li class="group">
+                                <a href="#gallery"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-red-500">Gallery</a>
+                            </li>
+                            <li class="group">
+                                <a href="#clients"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-red-500">Clients</a>
+                            </li>
+                            <li class="group">
+                                <a href="#blog"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-red-500">Blog</a>
+                            </li>
+                            <li class="group">
+                                <a href="#contact"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-red-500">Contact</a>
+                            </li>
+                            <!-- Dark Mode Toggle as Navbar Item -->
+                            <li class="group lg:ml-4 mt-3 lg:mt-0 mx-8 lg:mx-0">
+                                <button id="dark-toggle"
+                                    class="relative w-10 h-10 rounded-full flex justify-center items-center bg-slate-200 dark:bg-slate-700 transition">
+                                    <span id="icon-sun-moon" class="text-2xl"></span>
+                                </button>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Hero Section Start -->
+    <section id="home" class="pt-36">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center gap-8 lg:gap-0">
+                <!-- Left Section Start -->
+                <div class="w-full px-4 lg:w-1/2">
+                    <h1 class="text-base font-semibold text-red-500 md:text-2xl">
+                        Hai Semua 👋, perkenalkan saya
+                        <span class="block font-bold text-dark dark:text-white text-4xl lg:text-5xl mb-6 mt-4">
+                            Syauqillah Rahman
+                        </span>
+                    </h1>
+                    <h2 class="font-medium text-slate-500 text-lg mb-6 mt-3 lg:text-2xl">
+                        <span id="typingText" class="text-dark dark:text-white"></span>
+                        <span class="border-r-2 border-dark dark:border-white animate-pulse ml-1"></span>
+                    </h2>
+                    <p class="font-medium text-slate-400 mb-8 leading-relaxed">
+                        Selamat datang di website saya, dan terima kasih atas kunjungannya
+                        <span class="text-dark dark:text-white font-bold"><i>yah</i></span>
+                    </p>
+                    <button
+                        class="text-base font-semibold text-white bg-red-600 py-3 px-10 rounded-full 
+                               hover:bg-orange-800 hover:shadow-lg hover:shadow-red-500/50 transition duration-400 ease-in-out">
+                        Hubungi Saya
+                    </button>
+                </div>
+                <!-- Left Section End -->
+                <!-- Right Section Start -->
+                <div class="w-full px-4 lg:w-1/2 flex justify-center lg:justify-end self-end">
+                    <div class="relative mt-10 lg:mt-0 group">
+                        <span
+                            class="absolute bottom-0 left-1/2 -z-10 -translate-x-1/2 -md-4 md:scale-125 transition duration-500 group-hover:scale-110">
+                            <svg width="500" height="350" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="#dc2626"
+                                    d="M70.9,-16.8C79.5,3.4,65.5,37.1,40.2,55.6C14.8,74.1,-21.9,77.4,-40.9,62.2C-60,46.9,-61.4,13.3,-51.6,-8.6C-41.9,-30.4,-20.9,-40.4,5.1,-42C31.2,-43.7,62.4,-37,70.9,-16.8Z"
+                                    transform="translate(83 100) scale(1.1)" />
+                            </svg>
+                        </span>
+
+                        <img src="img/Foto formal berjas oki.png" alt="Syauqillah Rahman" class="relative z-10 w-full max-w-[450px] md:max-w-[450px] h-auto object-cover 
+                                    transition-all duration-600 cursor-pointer
+                                    filter drop-shadow(0 0 0 rgba(0,0,0,0))
+                                    group-hover:drop-shadow-[0_0_30px_#dc2626] 
+                                    group-hover:scale-115" />
+                    </div>
+                </div>
+                <!-- Right Section End -->
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="pt-36 pb-32">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-start lg:items-center">
+                <!-- Left Content -->
+                <div class="w-full px-4 mb-10 lg:w-1/2">
+                    <h4 class="font-bold uppercase text-red-500 text-2xl mb-3">About <span
+                            class="text-amber-600">Me</span></h4>
+                    <h2 class="font-bold text-shimmer text-dark dark:text-white text-3xl lg:text-4xl mb-5 max-w-md">
+                        Profil Mengenai Saya
+                    </h2>
+                    <p class="font-medium text-base lg:text-lg text-slate-500 max-w-xl leading-relaxed">
+                        Halo, perkenalkan nama saya Syauqillah Rahman, biasa di panggil Oki, Saya merupakan seorang
+                        mahasiswa yang memiliki minat besar di bidang teknologi informasi, khususnya dalam pengembangan
+                        web dan desain antarmuka.
+                        Saat ini, saya berkuliah di Universitas Subang, pada Program Studi Sistem Informasi. <br>
+                        <br>Asal saya dari Kabupaten Indramayu jawa barat, dan kelahiran saya di tahun 2006.
+                        Sebagai mahasiswa, saya terbiasa belajar secara mandiri maupun kolaboratif, baik melalui
+                        perkuliahan, proyek kecil, maupun eksplorasi di luar kampus.
+                        Saya percaya bahwa proses belajar tidak hanya terjadi di ruang kelas, tetapi juga melalui
+                        pengalaman langsung dan konsistensi dalam berlatih untuk mengembangkangkan skil.
+                    </p>
+                </div>
+                <!-- Right Content -->
+                <div class="w-full px-4 lg:w-1/2">
+                    <h3 class="font-semibold text-shimmer text-dark dark:text-white text-2xl lg:text-3xl mb-4 lg:pt-6">
+                        Moto hidup
+                    </h3>
+                    <p class="font-medium text-base lg:text-lg text-gray-400 mb-6 leading-relaxed">
+                        <i>Tetap berjuang walau prosesnya melelahkan</i>
+                    </p>
+                    <h4 class="font-bold text-red-600 text-shadow-lg text-lg te mb-3">Mari <span
+                            class="text-orange-500">Menjalin Relasi</span></h4>
+                    <!-- Social Icons -->
+                    <div class="flex items-center flex-wrap gap-4">
+                        <a href="https://youtube.com/@okirahman2408?si=3DfmvjgfnP51nQHe" target="_blank"
+                            class="social-btn" aria-label="YouTube">
+                            <i data-lucide="youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com/s_rahmannn06?utm_source=qr&igsh=dDk3MWZ2a2xrbXVp"
+                            target="_blank" class="social-btn" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/17nDE5XPWg/" target="_blank" class="social-btn"
+                            aria-label="Facebook">
+                            <span class="[&>svg]:h-5 [&>svg]:w-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 320 512">
+                                    <path
+                                        d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z" />
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="https://www.tiktok.com/@rhmn279?_r=1&_t=ZS-939AHnaeYIG" target="_blank"
+                            class="social-btn" aria-label="TikTok">
+                            <span class="[&>svg]:h-5 [&>svg]:w-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 448 512">
+                                    <path
+                                        d="M448 209.9a210.1 210.1 0 0 1 -122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3V278.2a74.6 74.6 0 1 0 52.2 71.2V0l88 0a121.2 121.2 0 0 0 1.9 22.2h0A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z" />
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/syauqillah-rahman-5aa074393/" target="_blank"
+                            class="social-btn" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="https://github.com/okirahman-stack" target="_blank" class="social-btn"
+                            aria-label="Github">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Gallery Section Start -->
+    <section id="gallery" class="pt-36 pb-16 bg-slate-100 dark:bg-slate-900">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-bold text-2xl text-red-500 mb-3 uppercase tracking-widest"><span
+                            class="text-amber-500">MY</span> Gallery</h4>
+                    <h2 class="font-bold text-dark dark:text-white text-3xl mb-4 sm:text-4xl lg:text-5xl">Koleksi
+                        Gallery</h2>
+                    <p class="font-medium text-md text-slate-500 md:text-lg">Foto foto iconik saya pada saat masih duduk
+                        di bangku SMK hingga sekarang di bangku kuliah</p>
+                </div>
+            </div>
+            <div class="w-full px-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:w-10/12 xl:mx-auto">
+                <!-- Gallery Items (1-9) -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/Foto di UM.jpg" alt="Image 1"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Foto kunjungan di UM</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/Foto di puncak gunung baru.jpg" alt="Image 2"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Foto di Gunung Bromo</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/Foto bersama di PKL.jpeg" alt="Image 3"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Foto PKL SMK</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/Foto Kelas 3 SMK .jpeg" alt="Image 4"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Foto bersama kelas 3 SMK</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/Foto bersama satukelas batik.jpeg" alt="Image 5"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Foto kuliah satu kelas</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/Foto bersama Observasi PTI.jpeg" alt="Image 6"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Foto bersama hasil observasi</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Section End -->
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 hidden z-9999 bg-black/80 items-center justify-center">
+        <button id="lightboxClose"
+            class="absolute top-6 right-6 text-white text-3xl font-bold hover:text-red-500 transition">
+            &times;
+        </button>
+        <button id="lightboxPrev"
+            class="absolute left-5 md:left-10 text-white text-4xl font-bold hover:text-red-500 transition">
+            &#10094;
+        </button>
+        <img id="lightboxImage"
+            class="max-w-[90%] max-h-[90%] rounded-xl shadow-2xl transition-transform duration-300 scale-95" />
+        <button id="lightboxNext"
+            class="absolute right-5 md:right-10 text-white text-4xl font-bold hover:text-red-500 transition">
+            &#10095;
+        </button>
+    </div>
+
+    <!-- Clients Section Start -->
+    <section id="clients" class="pt-36 pb-32 bg-linear-to-br from-slate-800 via-slate-900 to-black">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="mx-auto max-w-xl text-center mb-14">
+                    <h4 class="font-bold text-2xl text-red-500 mb-2 uppercase tracking-widest"><span
+                            class="text-amber-500">Our</span> Clients</h4>
+                    <h2 class="font-bold text-white text-3xl mb-2 sm:text-4xl lg:text-5xl leading-20">Yang Pernah
+                        Menjalin Kerjasama</h2>
+                    <p class="font-medium text-slate-300 md:text-lg">Kami pernah menjalin kerja sama dengan perusahaan
+                        besar dan terkenal di dunia, namun kami bekerja sama secara sepihak</p>
+                </div>
+            </div>
+            <div class="relative w-full overflow-hidde py-5">
+                <div class="client-slider flex items-center justify-center gap-10">
+                    <!-- Client Logos (duplicated for seamless loop) -->
+                    <div class="client-item"><img src="img/clients/google.svg" alt="Google" /></div>
+                    <div class="client-item"><img src="img/clients/microsoft.svg" alt="Microsoft" /></div>
+                    <div class="client-item"><img src="img/clients/Nvidia_logo_01.png" alt="Nvidia" /></div>
+                    <div class="client-item"><img src="img/clients/amazon-2-logo-svg.svg" alt="Amazon" /></div>
+                    <div class="client-item"><img src="img/clients/youtube.svg" alt="Youtube" /></div>
+                    <div class="client-item"><img src="img/clients/oracle-svg.svg" alt="Oracle" /></div>
+                    <div class="client-item"><img src="img/clients/IBM_logo.svg.svg" alt="IBM" /></div>
+
+                    <!-- Duplicates for seamless animation -->
+                    <div class="client-item"><img src="img/clients/google.svg" alt="Google" /></div>
+                    <div class="client-item"><img src="img/clients/microsoft.svg" alt="Microsoft" /></div>
+                    <div class="client-item"><img src="img/clients/Nvidia_logo_01.png" alt="Nvidia" /></div>
+                    <div class="client-item"><img src="img/clients/amazon-2-logo-svg.svg" alt="Amazon" /></div>
+                    <div class="client-item"><img src="img/clients/youtube.svg" alt="YouTube" /></div>
+                    <div class="client-item"><img src="img/clients/oracle-svg.svg" alt="Oracle" /></div>
+                    <div class="client-item"><img src="img/clients/IBM_logo.svg.svg" alt="IBM" /></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Clients Section End -->
+
+    <!-- Blog Section Start -->
+    <section id="blog" class="pt-36 pb-32 bg-slate-100 dark:bg-slate-900">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-bold text-2xl text-red-500 mb-3 uppercase tracking-widest"><span
+                            class="text-amber-500">My</span> Blog</h4>
+                    <h2 class="font-bold text-slate-800 dark:text-white text-3xl mb-4 sm:text-4xl lg:text-5xl">
+                        Hasil Projek Saya
+                    </h2>
+                    <p class="font-medium text-slate-500 md:text-lg">
+                        Berikut beberapa hasil projek yang sudah saya buat
+                    </p>
+                </div>
+            </div>
+            <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:w-10/12 xl:mx-auto px-4">
+                <!-- Blog Card 1 -->
+                <article class="group relative bg-white dark:bg-slate-800 rounded-2xl 
+           shadow-lg transition duration-600
+           hover:-translate-y-2 
+           /* Efek Glow & Shadow Luar saat Hover */
+           hover:shadow-[0_0_30px_rgba(239,68,68,0.4)]
+           hover:ring-2 hover:ring-red-500/80">
+
+                    <div class="pointer-events-none absolute -inset-1 rounded-2xl
+               opacity-0 blur-2xl transition duration-500
+               group-hover:opacity-100
+               bg-red-500/20">
+                    </div>
+
+                    <a href="img/Folder Project/DW_T2_Syauqillah_Rahman_D1A250039.html/form_index.html">
+                        <div class="relative overflow-hidden rounded-t-2xl">
+                            <img src="img/my project/DW_T2_pengisian data mahasiswa.png"
+                                class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                                alt="Blog Image" />
+                            <span
+                                class="absolute top-4 left-4 bg-red-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                                Form Registrasi
+                            </span>
+                        </div>
+
+                        <div class="p-6 relative">
+                            <p class="text-sm text-slate-500 mb-2">
+                                12 Des 2025 • 5 menit baca
+                            </p>
+
+                            <h3 class="mb-3">
+                                <a href="img/Folder Project/DW_T2_Syauqillah_Rahman_D1A250039.html/form_index.html"
+                                    class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-red-500 transition line-clamp-2">
+                                    Projek form pengisian data mahasiswa fasilkom
+                                </a>
+                            </h3>
+
+                            <p class="text-slate-500 mb-6 line-clamp-3">
+                                Saya membuat projek untuk pengisian data mahasiswa dengan menggunakan visual studio
+                                code, dengan bahasa pemograman HTML dan CSS.
+                            </p>
+
+                            <a href="img/Folder Project/DW_T2_Syauqillah_Rahman_D1A250039.html/form_index.html" class="inline-flex items-center gap-1 text-red-600 font-semibold text-sm
+                  transition-all group-hover:gap-2">
+                                Baca Selengkapnya <span class="text-lg">→</span>
+                            </a>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Blog Card 2 -->
+                <article class="group relative bg-white dark:bg-slate-800 rounded-2xl 
+           shadow-lg transition duration-600
+           hover:-translate-y-2 
+           /* Efek Glow & Shadow Luar saat Hover */
+           hover:shadow-[0_0_30px_rgba(239,68,68,0.4)]
+           hover:ring-2 hover:ring-red-500/80">
+
+                    <div class="pointer-events-none absolute -inset-1 rounded-2xl
+               opacity-0 blur-2xl transition duration-500
+               group-hover:opacity-100
+               bg-red-500/20">
+                    </div>
+                    <a href="img/Folder Project/DW_T3_Syauqillah_Rahman_D1A250039.html/todolist.index.html">
+                        <div class="relative overflow-hidden rounded-t-2xl">
+                            <img src="img/my project/DW_T3_list harian.png"
+                                class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                                alt="Blog Image" />
+                            <span
+                                class="absolute top-4 left-4 bg-red-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                                To do list
+                            </span>
+                        </div>
+
+                        <div class="p-6 relative">
+                            <p class="text-sm text-slate-500 mb-2">
+                                12 Des 2025 • 5 menit baca
+                            </p>
+
+                            <h3 class="mb-3">
+                                <a href="img/Folder Project/DW_T3_Syauqillah_Rahman_D1A250039.html/todolist.index.html"
+                                    class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-red-500 transition line-clamp-2">
+                                    Projek To do list atau list harian sederhana
+                                </a>
+                            </h3>
+
+                            <p class="text-slate-500 mb-6 line-clamp-3">
+                                Saya membuat projek To do list yang bisa mencatat list harian yang tersimpan di data
+                                webnya, dengan menggunakan visual studio
+                                code, dengan bahasa pemograman HTML CSS dan JavaScript.
+                            </p>
+
+                            <a href="img/Folder Project/DW_T3_Syauqillah_Rahman_D1A250039.html/todolist.index.html"
+                                class="inline-flex items-center gap-1 text-red-600 font-semibold text-sm
+                  transition-all group-hover:gap-2">
+                                Baca Selengkapnya <span class="text-lg">→</span>
+                            </a>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Blog Card 3 -->
+                <article class="group relative bg-white dark:bg-slate-800 rounded-2xl 
+           shadow-lg transition duration-600
+           hover:-translate-y-2 
+           /* Efek Glow & Shadow Luar saat Hover */
+           hover:shadow-[0_0_30px_rgba(239,68,68,0.4)]
+           hover:ring-2 hover:ring-red-500/80">
+
+                    <div class="pointer-events-none absolute -inset-1 rounded-2xl
+               opacity-0 blur-2xl transition duration-500
+               group-hover:opacity-100
+               bg-red-500/20">
+                    </div>
+                    <a href="img/Folder Project/DW_UTS_D1A250039_SYAUQILLAH_RAHMAN/index.uts.html">
+                        <div class="relative overflow-hidden rounded-t-2xl">
+                            <img src="img/my project/DW_UTS_Syauqillah.png"
+                                class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                                alt="Blog Image" />
+                            <span
+                                class="absolute top-4 left-4 bg-red-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                                layanan website
+                            </span>
+                        </div>
+
+                        <div class="p-6 relative">
+                            <p class="text-sm text-slate-500 mb-2">
+                                12 Des 2025 • 5 menit baca
+                            </p>
+
+                            <h3 class="mb-3">
+                                <a href="img/Folder Project/DW_UTS_D1A250039_SYAUQILLAH_RAHMAN/index.uts.html" class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-red-500 transition line-clamp-2">
+                                    Projek layanan jasa pembuatan website dan desain grafis
+                                </a>
+                            </h3>
+
+                            <p class="text-slate-500 mb-6 line-clamp-3">
+                                Saya membuat projek tentang layanan jasa untuk pembuatan website, freelance, desain
+                                grafis dan digital marketing, dengan menggunakan visual studio
+                                code, dengan bahasa pemograman HTML CSS dan JavaScript.
+                            </p>
+
+                            <a href="img/Folder Project/DW_UTS_D1A250039_SYAUQILLAH_RAHMAN/index.uts.html" class="inline-flex items-center gap-1 text-red-600 font-semibold text-sm
+                  transition-all group-hover:gap-2">
+                                Baca Selengkapnya <span class="text-lg">→</span>
+                            </a>
+                        </div>
+                </article>
+
+                <!-- Blog Card 4 -->
+                <article class="group relative bg-white dark:bg-slate-800 rounded-2xl 
+           shadow-lg transition duration-600
+           hover:-translate-y-2 
+           /* Efek Glow & Shadow Luar saat Hover */
+           hover:shadow-[0_0_30px_rgba(239,68,68,0.4)]
+           hover:ring-2 hover:ring-red-500/80">
+
+                    <div class="pointer-events-none absolute -inset-1 rounded-2xl
+               opacity-0 blur-2xl transition duration-500
+               group-hover:opacity-100
+               bg-red-500/20">
+                    </div>
+                    <a href="img/Folder Project/Portofolio_Syauqillah-Rahman_D1A250039/index.html">
+                        <div class="relative overflow-hidden rounded-t-2xl">
+                            <img src="img/my project/DW_ST2_bootstrap.png"
+                                class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                                alt="Blog Image" />
+                            <span
+                                class="absolute top-4 left-4 bg-red-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                                Portofolio
+                            </span>
+                        </div>
+
+                        <div class="p-6 relative">
+                            <p class="text-sm text-slate-500 mb-2">
+                                12 Des 2025 • 5 menit baca
+                            </p>
+
+                            <h3 class="mb-3">
+                                <a href="img/Folder Project/Portofolio_Syauqillah-Rahman_D1A250039/index.html" class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-red-500 transition line-clamp-2">
+                                    Projek portofolio saya menggunakan bootstrap
+                                </a>
+                            </h3>
+
+                            <p class="text-slate-500 mb-6 line-clamp-3">
+                                Saya membuat projek portofolio sederhana yang berisi beberapa projek saya dengan desain
+                                modern dan elegan, dengan menggunakan visual studio
+                                code, dengan bahasa pemograman Bootstrap.
+                            </p>
+
+                            <a href="img/Folder Project/Portofolio_Syauqillah-Rahman_D1A250039/index.html" class="inline-flex items-center gap-1 text-red-600 font-semibold text-sm
+                  transition-all group-hover:gap-2">
+                                Baca Selengkapnya <span class="text-lg">→</span>
+                            </a>
+                        </div>
+                </article>
+            </div>
+            <div class="text-center mt-16">
+                <button
+                    class="px-26 py-3 rounded-full bg-red-500 text-white font-semibold hover:bg-red-600 transition hover:shadow-3xl">
+                    Muat Hasil Projek Lainnya
+                </button>
+            </div>
+        </div>
+        </a>
+    </section>
+    <!-- Blog Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="pt-36 pb-32 bg-slate-50 dark:bg-slate-900">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="max-w-2xl mx-auto text-center mb-16">
+                    <h4 class="font-bold text-2xl text-red-500 mb-3 uppercase tracking-widest"><span
+                            class="text-amber-500">My</span> Contact</h4>
+                    <h2 class="font-bold text-3xl sm:text-4xl lg:text-5xl text-slate-800 dark:text-white mb-4">
+                        Hubungi Kami
+                    </h2>
+                    <p class="text-slate-500 md:text-lg">
+                        Silakan hubungi kami untuk berkolaborasi, berdiskusi, atau ingin mengajukan pertanyaan lainnya.
+                    </p>
+                </div>
+            </div>
+            <div class="w-full px-4">
+                <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-2xl shadow-xl p-8 sm:p-10">
+                    <form id="contactForm" class="space-y-8">
+                        <!-- Name -->
+                        <div class="relative">
+                            <input type="text" id="name" required class="peer w-full bg-transparent border border-slate-300 dark:border-slate-600 
+                                     text-slate-800 dark:text-white p-4 rounded-xl outline-none
+                                     focus:ring-2 focus:ring-red-500 focus:border-red-500 transition" />
+                            <label for="name" class="absolute left-4 top-4 text-slate-500 
+                                     peer-focus:text-red-500 peer-focus:-top-3 peer-focus:text-sm
+                                     peer-valid:-top-3 peer-valid:text-sm
+                                     bg-white dark:bg-slate-800 px-1 transition">
+                                Nama
+                            </label>
+                        </div>
+                        <!-- Email -->
+                        <div class="relative">
+                            <input type="email" id="email" required class="peer w-full bg-transparent border border-slate-300 dark:border-slate-600 
+                                     text-slate-800 dark:text-white p-4 rounded-xl outline-none
+                                     focus:ring-2 focus:ring-red-500 focus:border-red-500 transition" />
+                            <label for="email" class="absolute left-4 top-4 text-slate-500 
+                                     peer-focus:text-red-500 peer-focus:-top-3 peer-focus:text-sm
+                                     peer-valid:-top-3 peer-valid:text-sm
+                                     bg-white dark:bg-slate-800 px-1 transition">
+                                Email
+                            </label>
+                        </div>
+                        <!-- Message -->
+                        <div class="relative">
+                            <textarea id="message" rows="4" required class="peer w-full bg-transparent border border-slate-300 dark:border-slate-600 
+                                     text-slate-800 dark:text-white p-4 rounded-xl outline-none resize-none
+                                     focus:ring-2 focus:ring-red-500 focus:border-red-500 transition"></textarea>
+                            <label for="message" class="absolute left-4 top-4 text-slate-500 
+                                     peer-focus:text-red-500 peer-focus:-top-3 peer-focus:text-sm
+                                     peer-valid:-top-3 peer-valid:text-sm
+                                     bg-white dark:bg-slate-800 px-1 transition">
+                                Pesan
+                            </label>
+                        </div>
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full bg-linear-to-r from-red-600 to-red-700 
+                                 hover:from-red-800 hover:to-red-900
+                                 text-white font-semibold py-4 rounded-full
+                                 transition duration-300 hover:shadow-2xl active:scale-95">
+                            Kirim Pesan 🚀
+                        </button>
+                        <!-- Status Message -->
+                        <p id="formStatus" class="text-center text-sm"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-black pt-24 pb-12">
+        <div class="container">
+            <div class="flex flex-wrap">
+                <div class="w-full px-4 mb-12 text-slate-300 font-medium md:w-1/3">
+                    <h2 class="font-bold text-3xl text-white mb-5">Fakultas Ilmu Komputer</h2>
+                    <h3 class="font-bold text-2xl mb-2">Hubungi Kami</h3>
+                    <p>ockirahman@gmail.com</p>
+                    <p>Jl. R.A Kartini Wanareja</p>
+                    <p>Subang</p>
+                </div>
+                <div class="w-full px-4 mb-12 md:w-1/3">
+                    <h3 class="font-semibold text-xl text-white mb-5">Kategori Tulisan</h3>
+                    <ul class="text-slate-300">
+                        <li><a href="#" class="inline-block text-base hover:text-red-400 mb-3">Programming</a></li>
+                        <li><a href="#" class="inline-block text-base hover:text-red-400 mb-3">Teknologi</a></li>
+                        <li><a href="#" class="inline-block text-base hover:text-red-400 mb-3">Gaya Hidup</a></li>
+                        <li><a href="#" class="inline-block text-base hover:text-red-400 mb-3">Karier</a></li>
+                        <li><a href="#" class="inline-block text-base hover:text-red-400 mb-3">Investasi</a></li>
+                    </ul>
+                </div>
+                <div class="w-full px-4 mb-12 md:w-1/3">
+                    <h3 class="font-semibold text-xl text-white mb-5">Tautan</h3>
+                    <ul class="text-slate-300">
+                        <li><a href="#home" class="inline-block text-base hover:text-red-400 mb-3">Beranda</a></li>
+                        <li><a href="#about" class="inline-block text-base hover:text-red-400 mb-3">About</a></li>
+                        <li><a href="#gallery" class="inline-block text-base hover:text-red-400 mb-3">Gallery</a></li>
+                        <li><a href="#clients" class="inline-block text-base hover:text-red-400 mb-3">Clients</a></li>
+                        <li><a href="#blog" class="inline-block text-base hover:text-red-400 mb-3">Blog</a></li>
+                        <li><a href="#contact" class="inline-block text-base hover:text-red-400 mb-3">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-full pt-10 border-t border-slate-700">
+                <div class="flex items-center justify-center gap-4 mb-5">
+                    <a href="https://youtube.com/@okirahman2408?si=3DfmvjgfnP51nQHe" target="_blank" class="social-btn"
+                        aria-label="YouTube">
+                        <i data-lucide="youtube"></i>
+                    </a>
+                    <a href="https://www.instagram.com/s_rahmannn06?utm_source=qr&igsh=dDk3MWZ2a2xrbXVp" target="_blank"
+                        class="social-btn" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/17nDE5XPWg/" target="_blank" class="social-btn"
+                        aria-label="Facebook">
+                        <span class="[&>svg]:h-5 [&>svg]:w-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 320 512">
+                                <path
+                                    d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z" />
+                            </svg>
+                        </span>
+                    </a>
+                    <a href="https://www.tiktok.com/@rhmn279?_r=1&_t=ZS-939AHnaeYIG" target="_blank" class="social-btn"
+                        aria-label="TikTok">
+                        <span class="[&>svg]:h-5 [&>svg]:w-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 448 512">
+                                <path
+                                    d="M448 209.9a210.1 210.1 0 0 1 -122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3V278.2a74.6 74.6 0 1 0 52.2 71.2V0l88 0a121.2 121.2 0 0 0 1.9 22.2h0A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z" />
+                            </svg>
+                        </span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/syauqillah-rahman-5aa074393/" target="_blank"
+                        class="social-btn" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="https://github.com/okirahman-stack" target="_blank" class="social-btn" aria-label="Github">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                </div>
+                <p class="font-medium text-sm text-slate-500 text-center">
+                    Dibuat dengan
+                    <button id="loveBtn" class="relative inline-flex items-center justify-center text-red-500 mx-1"
+                        aria-label="Love">
+                        <span id="loveIcon" class="inline-block leading-none select-none">❤️</span>
+                    </button>
+                    oleh
+                    <a href="http://instagram.com/" target="_blank" class="font-bold text-red-400">
+                        Syauqillah Rahman
+                    </a>,
+                    menggunakan
+                    <a href="https://tailwindcss.com/" target="_blank" class="font-bold text-red-500">
+                        Tailwind CSS v4.1
+                    </a>.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 right-10 w-12 h-12 rounded-full bg-red-500 text-white
+           shadow-lg outline-hidden items-center justify-center text-2xl
+           hover:bg-red-600 transition-all duration-300 opacity-0 hidden z-50">
+        ↑
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="src/script.js"></script>
+</body>
+
+</html>

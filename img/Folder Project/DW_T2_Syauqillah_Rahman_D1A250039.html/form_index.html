@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendataan Mahasiswa</title>
+    <link rel="stylesheet" href="form_styles.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h2>FORM PENGISIAN DATA MAHASISWA SISTEM INFORMASI</h2>
+        <div class="logo">
+            <img src="logo-fakultas Fasilkom.jpeg" alt="Logo Universitas Subang" width="600">
+                    </div>
+    </header>
+
+    <form id="registrationForm" action="#" method="post">
+
+        <div class="form-group">
+            <label for="npm">Nomor Pokok Mahasiswa</label>
+            <span>:</span>
+            <input type="text" id="npm" name="npm" required>
+        </div>
+
+        <div class="form-group">
+            <label for="nama">Nama Mahasiswa</label>
+            <span>:</span>
+            <input type="text" id="nama" name="nama" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Aktif</label>
+            <span>:</span>
+            <input type="email" id="email" name="email" required placeholder="contoh@gmail.com">
+        </div>
+
+        <div class="form-group">
+            <label for="nohp">No HP</label>
+            <span>:</span>
+            <input type="tel" id="nohp" name="nohp" required placeholder="contoh: 081234567890">
+        </div>
+
+        <div class="form-group">
+            <label for="alamat">Alamat</label>
+            <span>:</span>
+            <input type="text" id="alamat" name="alamat" required placeholder="masukan almat lengkap">
+        </div>
+
+        <div class="form-group date-group">
+            <label for="tempat_lahir">Tempat, tanggal lahir</label>
+            <span>:</span>
+            <input type="text" id="tempat_lahir" name="tempat_lahir" class="input-tempat" required placeholder="tempat lahir">
+            <span class="separator">,</span>
+            <input type="date" id="tanggal_lahir" name="tanggal_lahir" class="input-tanggal" required>
+        </div>
+
+        <div class="form-group">
+            <label for="agama">Agama</label>
+            <span>:</span>
+            <select id="agama" name="agama" required>
+                <option value="" disabled selected>Pilih Agama</option>
+                <option value="Islam">Islam</option>
+                <option value="Kristen">Kristen</option>
+                <option value="Katolik">Katolik</option>
+                <option value="Hindu">Hindu</option>
+                <option value="Buddha">Buddha</option>
+                <option value="Konghucu">Konghucu</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <span>:</span>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="form-group">
+            <label for="retype_password">Retype Password</label>
+            <span>:</span>
+            <input type="password" id="retype_password" name="retype_password" required>
+        </div>
+
+        <div class="form-group">
+            <label>Jenis Kelamin</label>
+            <span>:</span>
+            <div class="input-control radio-group">
+                <input type="radio" id="pria" name="jenis_kelamin" value="Pria" required>
+                <label for="pria">Laki-Laki</label>
+
+                <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita">
+                <label for="wanita">Perempuan</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Hobby</label>
+            <span>:</span>
+            <div class="input-control checkbox-group">
+                <input type="checkbox" id="membaca" name="hobby[]" value="Membaca">
+                <label for="membaca">Membaca</label>
+
+                <input type="checkbox" id="mendesain" name="hobby[]" value="Mendesain">
+                <label for="mendesain">Mendesain</label>
+
+                <input type="checkbox" id="Ngoding" name="hobby[]" value="Ngoding">
+                <label for="ngoding">Ngoding</label>
+                
+                <input type="checkbox" id="lain2" name="hobby[]" value="Lain2">
+                <label for="lainnya">Lainnya</label>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="tingkat_pendidikan">Tingkat Pendidikan</label>
+            <span>:</span>
+            <input type="text" id="tingkat_pendidikan" name="tingkat_pendidikan" placeholder="Contoh: S1">
+        </div>
+
+        <div class="form-group textarea-group">
+            <label for="deskripsi">Deskripsi</label>
+            <span>:</span>
+            <textarea id="deskripsi" name="deskripsi"></textarea>
+        </div>
+
+        <div class="button-group">
+            <button type="submit" class="btn-kirim">Kirim</button>
+            <button type="reset" class="btn-reset">Reset</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
